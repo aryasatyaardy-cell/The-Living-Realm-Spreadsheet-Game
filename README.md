@@ -3,6 +3,7 @@ Explore your potential, develop your talents, manage your gold, complete quest, 
 The living Realm is a game made entirely in Google Spreadsheet with no script nor js <br>
 Made spesifically for travelers and adventurers who wanted to track their life, self improvement and support their life <br>
 
+
 ## This game offers
 - Talent management 
 Wizzy analyse your talents in real life, each with different categories and expertise that reflect your ability on certain talent <br>
@@ -140,3 +141,11 @@ Created by Asta on [Instagram](https://www.instagram.com/asta_does_stuff/)
 Designed and developed as a personal life-gamification project, combining RPG-inspired worldbuilding with practical tools for self-development, organization, and progress tracking. <br>
 
 _The realm is yours to explore. Your story is yours to write._
+
+
+
+
+
+
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=aryasatyaardy-cell&theme=0)](https://git-wrapped.com/profiles/aryasatyaardy-cell)
